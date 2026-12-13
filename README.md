@@ -33,7 +33,6 @@ This site can be deployed using GitHub Pages or any static hosting provider.
 
 ## Contact
 - Email: maingishadrack39@gmail.com
-- Phone: 0112467740
 - LinkedIn: https://www.linkedin.com/in/shadrack-maingi-61076437a
 
 ## License
