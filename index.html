@@ -1,414 +1,256 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shadrack Maingi - Computer Science Student and Cybersecurity professional focused on SOC operations, threat detection, and incident response.">
-    <meta name="keywords" content="cybersecurity, SOC analyst, incident response, ethical hacking, threat detection, computer science">
-    <meta name="author" content="Shadrack Maingi">
-    <meta name="theme-color" content="#07111f">
-    <title>Shadrack Maingi | Cybersecurity Professional</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadrack Maingi | Aspiring SOC Analyst</title>
+<meta name="description" content="Shadrack Maingi, Computer Science student and aspiring SOC Analyst: log analysis, Splunk, phishing and incident investigation, MITRE ATT&CK.">
+<meta name="author" content="Shadrack Maingi">
+<meta name="theme-color" content="#07111f">
+<meta property="og:title" content="Shadrack Maingi | Aspiring SOC Analyst">
+<meta property="og:description" content="Detection, log analysis and incident response projects, labs and certifications.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shaddie-coder.github.io/shadrack-maingi-portfolio/profile.jpeg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar">
-            <div class="nav-logo">
-                <a href="#home">
-                    <i class="fas fa-shield-alt"></i>
-                    <span>Shadrack Maingi</span>
-                </a>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#resume" class="nav-link">Resume</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#labs" class="nav-link">Labs</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header class="site-header">
+<nav class="navbar" aria-label="Main">
+<div class="nav-logo"><a href="#home"><i class="fas fa-shield-alt"></i><span>Shadrack Maingi</span></a></div>
+<button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu"><i class="fas fa-bars"></i></button>
+<ul class="nav-menu" id="nav-menu">
+<li><a href="#about" class="nav-link">About</a></li>
+<li><a href="#resume" class="nav-link">Resume</a></li>
+<li><a href="#skills" class="nav-link">Skills</a></li>
+<li><a href="#projects" class="nav-link">Projects</a></li>
+<li><a href="#labs" class="nav-link">Labs</a></li>
+<li><a href="#writeup" class="nav-link">Writeup</a></li>
+<li><a href="#contact" class="nav-link">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section id="home" class="hero">
+<div class="hero-content">
+<img src="profile.jpeg" alt="Portrait of Shadrack Maingi" class="profile-image" width="380" height="380">
+<div>
+<span class="eyebrow"><i class="fas fa-crosshairs"></i> Cyber Defense</span>
+<h1 class="hero-title">Shadrack <span class="accent">Maingi</span></h1>
+<p class="hero-subtitle">Aspiring SOC Analyst | Detection, Log Analysis &amp; Incident Response</p>
+<p class="hero-desc">Computer Science student at Murang'a University of Technology (graduating April 2027). I investigate phishing emails, read logs in Splunk, and turn attacker activity into timelines, IOCs and detection rules.</p>
+<div class="hero-actions">
+<a href="#projects" class="btn btn-primary"><i class="fas fa-folder-open"></i> View Projects</a>
+<a href="Shadrack_Maingi_CV.pdf" class="btn" download><i class="fas fa-download"></i> Download CV</a>
+<a href="#contact" class="btn"><i class="fas fa-envelope"></i> Contact</a>
+</div>
+<div class="social-links">
+<a href="https://www.linkedin.com/in/shadrack-maingi-61076437a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+<a href="https://github.com/shaddie-coder" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+<a href="mailto:maingishadrack39@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+</div>
+</div>
+</div>
+</section>
 
-    <main>
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <div class="hero-profile">
-                    <img class="profile-image" src="profile.jpeg" alt="Portrait of Shadrack Maingi">
-                </div>
+<section id="about"><div class="container">
+<div class="section-header"><h2>About Me</h2><div class="header-line"></div></div>
+<div class="two">
+<div class="panel">
+<p>I am a final-stage Computer Science student working towards a SOC Analyst role. My toolkit includes Splunk, Wireshark, Nmap, Nessus and VirusTotal, and I follow MITRE ATT&amp;CK, NIST CSF and ISO 27001.</p>
+<p>Through a cybersecurity virtual internship I investigated phishing and BEC emails, rebuilt an SSH brute-force attack from raw logs, and profiled a suspicious domain. At the Kenya School of Government I monitored network traffic and supported vulnerability assessments.</p>
+<p>I am currently completing the Cyber Shujaa Security Analyst Program and preparing for Cisco CCNA.</p>
+<ul class="chips">
+<li><i class="fas fa-check-circle"></i>Alert triage</li><li><i class="fas fa-check-circle"></i>Log analysis</li>
+<li><i class="fas fa-check-circle"></i>Threat detection</li><li><i class="fas fa-check-circle"></i>Incident response</li>
+<li><i class="fas fa-check-circle"></i>Phishing &amp; BEC analysis</li><li><i class="fas fa-check-circle"></i>OSINT</li>
+</ul>
+</div>
+<div class="stats">
+<div class="stat-card"><div class="stat-number">2+</div><div class="stat-label">Years of learning and security practice</div></div>
+<div class="stat-card"><div class="stat-number">6</div><div class="stat-label">Certificates and training programs</div></div>
+<div class="stat-card"><div class="stat-number">15+</div><div class="stat-label">Projects, labs, and security exercises completed</div></div>
+</div>
+</div>
+</div></section>
 
-                <div class="hero-copy">
-                    <span class="eyebrow"><i class="fas fa-radar"></i> Cyber Defense</span>
-                    <h1 class="hero-title">Shadrack <span class="accent">Maingi</span></h1>
-                    <p class="hero-subtitle">Computer Science Student | Cybersecurity Enthusiast | SOC Analyst</p>
-                    <p class="hero-tagline">Building practical skills to detect, investigate, and respond to modern cyber threats.</p>
-                    <p class="hero-description">
-                        I am a Computer Science student with a strong passion for cybersecurity, networking, and digital defense. I enjoy understanding how systems work, identifying security threats, and finding practical ways to protect digital environments. Through my studies, certifications, internships, and hands-on projects, I am building skills in SOC operations, threat detection, incident response, and network security.
-                    </p>
+<section id="resume"><div class="container">
+<div class="section-header"><h2>Resume</h2><div class="header-line"></div></div>
+<h3 class="sub">Education</h3>
+<div class="grid2">
+<div class="card"><div class="head"><h4>BSc in Computer Science</h4><span class="date">Jan 2023 – Apr 2027</span></div><p class="org">Murang'a University of Technology</p></div>
+<div class="card"><div class="head"><h4>Kenya Certificate of Secondary Education</h4><span class="date">2019 – 2022</span></div><p class="org">Kaumoni Boys' High School</p></div>
+</div>
+<h3 class="sub">Experience</h3>
+<div class="grid2">
+<div class="card"><div class="head"><h4>Cybersecurity &amp; Ethical Hacking Virtual Intern</h4><span class="date">Jul – Sep 2026</span></div><p class="org">Cryptonic Area</p>
+<ul><li>Delivered three analyst reports: email threat investigation, incident response and OSINT.</li><li>Identified 4 high-risk BEC and phishing emails and rebuilt an SSH brute-force-to-root attack chain.</li><li>Produced IOCs, a Critical severity rating and 8 detection rules.</li></ul></div>
+<div class="card"><div class="head"><h4>ICT Attachee</h4><span class="date">May – Aug 2026</span></div><p class="org">Kenya School of Government, Lower Kabete</p>
+<ul><li>Monitored network traffic with Wireshark for anomalies; analysis confirmed no intrusions.</li><li>Assisted with vulnerability assessments, security event monitoring and basic security audits.</li><li>Managed user accounts, troubleshot network issues and raised security awareness among staff.</li></ul></div>
+<div class="card"><div class="head"><h4>Data Entry Clerk</h4><span class="date">Feb – Aug 2024</span></div><p class="org">Mutwamwaki Secondary School</p>
+<ul><li>Maintained accurate, confidential records with data verification and Excel spreadsheets.</li></ul></div>
+<div class="card"><div class="head"><h4>Technical Staff Assistant</h4><span class="date">Oct 2022 – Aug 2023</span></div><p class="org">Starshiners Computer College</p>
+<ul><li>Troubleshot hardware, software and network issues and supported system maintenance.</li></ul></div>
+</div>
+<h3 class="sub">Certifications &amp; Training</h3>
+<div class="grid3">
+<div class="card"><h4>Security Analyst Program</h4><p class="org">Cyber Shujaa</p><span class="tag prog">In Progress</span></div>
+<div class="card"><h4>Cisco Certified Network Associate (CCNA)</h4><p class="org">Cisco</p><span class="tag prog">In Progress</span></div>
+<div class="card"><h4>Data Analytics Training</h4><p class="org">ICT Authority Kenya · Jul 2026</p><a class="link" href="https://training.smartacademy.go.ke/certificate-verification/?certificate_id=ICTA-1784531304-7855-49035" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify certificate</a></div>
+<div class="card"><h4>Google Security Operations – SOAR Analyst</h4><p class="org">Google Cloud Skills · May 2026</p><a class="link" href="https://www.skills.google/public_profiles/27d86ed5-157b-4e19-a2da-9e7f2cccf39b/badges/23959818" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify badge</a></div>
+<div class="card"><h4>JavaScript Essentials 2</h4><p class="org">Cisco Networking Academy · Oct 2025</p><a class="link" href="https://www.credly.com/badges/be7dd83c-a20f-495c-a8b9-5d6a6f07187a/" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify badge</a></div>
+<div class="card"><h4>JavaScript Essentials 1</h4><p class="org">Cisco Networking Academy · Oct 2025</p></div>
+<div class="card"><h4>Introduction to Cybersecurity</h4><p class="org">Cisco Networking Academy · May 2025</p><a class="link" href="https://www.credly.com/badges/bd38b5f1-3651-436b-9fb9-1a51cdedd2c6/" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify badge</a></div>
+<div class="card"><h4>Computer Hardware Basics</h4><p class="org">Cisco Networking Academy · Oct 2024</p><a class="link" href="https://www.credly.com/badges/1a4549da-acd0-4bd4-b4f5-812a850385e5/" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify badge</a></div>
+<div class="card"><h4>Networking Basics</h4><p class="org">Cisco Networking Academy · Mar 2024</p><a class="link" href="https://www.credly.com/badges/0dd77386-e9a8-4909-93c2-309c317e77e2/" target="_blank" rel="noopener noreferrer"><i class="fas fa-up-right-from-square"></i> Verify badge</a></div>
+<div class="card"><h4>SPSS and STATA</h4><p class="org">Kesap Research Centre · Nov 2023</p></div>
+<div class="card"><h4>ISACA Student Member</h4><p class="org">Professional membership</p></div>
+</div>
+</div></section>
 
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary"><i class="fas fa-folder-open"></i> View Projects</a>
-                        <a href="cv.html" target="_blank" class="btn btn-secondary"><i class="fas fa-download"></i> Resume</a>
-                        <a href="#contact" class="btn btn-tertiary"><i class="fas fa-envelope"></i> Contact</a>
-                    </div>
+<section id="skills"><div class="container">
+<div class="section-header"><h2>Technical Skills</h2><div class="header-line"></div></div>
+<div class="skills">
+<div class="skill-card"><h4>SIEM, SOAR &amp; Network Tools</h4><div class="tags"><span class="tag">Splunk</span><span class="tag">Google SecOps SOAR</span><span class="tag">Wireshark</span><span class="tag">Nmap</span><span class="tag">Nessus</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span></div></div>
+<div class="skill-card"><h4>Threat Intel &amp; OSINT</h4><div class="tags"><span class="tag">VirusTotal</span><span class="tag">MXToolbox</span><span class="tag">WHOIS</span><span class="tag">ViewDNS</span><span class="tag">nslookup</span><span class="tag">MITRE ATT&amp;CK</span></div></div>
+<div class="skill-card"><h4>Frameworks &amp; Standards</h4><div class="tags"><span class="tag">MITRE ATT&amp;CK</span><span class="tag">NIST CSF</span><span class="tag">ISO 27001</span><span class="tag">OWASP Top 10</span></div></div>
+<div class="skill-card"><h4>Languages</h4><div class="tags"><span class="tag">Python</span><span class="tag">Bash</span><span class="tag">PowerShell</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">HTML/CSS</span></div></div>
+<div class="skill-card"><h4>Systems &amp; Networking</h4><div class="tags"><span class="tag">Kali Linux</span><span class="tag">Windows</span><span class="tag">TCP/IP</span><span class="tag">Firewall configuration</span><span class="tag">Cisco Packet Tracer</span></div></div>
+<div class="skill-card"><h4>Data &amp; Analytics</h4><div class="tags"><span class="tag">Power BI</span><span class="tag">Business Intelligence</span><span class="tag">Data Cleaning</span><span class="tag">Reporting</span></div></div>
+</div>
+</div></section>
 
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/shadrack-maingi-61076437a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://github.com/shaddie-coder" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=maingishadrack39@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="projects"><div class="container">
+<div class="section-header"><h2>Projects</h2><div class="header-line"></div></div>
+<p class="note" style="margin-bottom:1.2rem">Projects 1 and 2 are simulated scenarios from my Cryptonic Area virtual internship. Identifiers are lab or documentation values.</p>
+<div class="grid3">
+<article class="card">
+<div class="icon-card"><i class="fas fa-envelope-open-text"></i></div>
+<h3>1. Email Threat Investigation</h3>
+<p><b>Problem:</b> 13 emails reported at a company (Solvex Industries) needed triage for phishing, BEC and malicious attachments.</p>
+<p><b>What I did:</b> Checked SPF/DKIM/DMARC headers and scanned links and files, then classified each email.</p>
+<p><b>Tools:</b> MXToolbox, VirusTotal, header analysis.</p>
+<p><b>Outcome:</b> 4 high-risk, 3 medium-risk and 6 safe emails, with IOCs and blocking and hardening recommendations.</p>
+</article>
+<article class="card">
+<img class="card-img" src="images/projects/ir-persistence.png" alt="Linux auth log showing a backdoor account, sudoers change and cron persistence" loading="lazy">
+<h3>2. Security Incident Response</h3>
+<p><b>Problem:</b> Suspicious SSH activity on a web server (webserver01) had to be investigated.</p>
+<p><b>What I did:</b> Correlated auth.log and syslog in Splunk and on the command line to rebuild the attack chain. <a class="link" href="#writeup">Read the writeup</a></p>
+<p><b>Tools:</b> Splunk, Linux CLI.</p>
+<p><b>Outcome:</b> Full attack timeline, Critical severity rating, 8 detection rules and a containment plan.</p>
+</article>
+<article class="card">
+<img class="card-img" src="images/projects/osint-dns.png" alt="DNSDumpster results showing Cloudflare-proxied hosts" loading="lazy">
+<h3>3. OSINT Investigation</h3>
+<p><b>Problem:</b> Assess whether the website chicken-road2.app is trustworthy.</p>
+<p><b>What I did:</b> Profiled registration, DNS, hosting and reputation from public sources.</p>
+<p><b>Tools:</b> WHOIS, nslookup, ViewDNS, DNSDumpster, ScamAdviser, VirusTotal.</p>
+<p><b>Outcome:</b> Rated moderate-to-high risk: privacy-shielded registration, Cloudflare-masked origin, a young domain and a mirror-domain naming pattern. <a class="link" href="https://github.com/shaddie-coder/osint-chicken-road2-investigation" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+<div class="shots"><img class="card-img" src="images/projects/osint-whois.png" alt="WHOIS domain information" loading="lazy"><img class="card-img" src="images/projects/osint-registrar.png" alt="WHOIS registrar information" loading="lazy"></div>
+</article>
+</div>
+<p style="margin-top:1.4rem" class="note">More code: <a class="link" href="https://github.com/shaddie-coder/Security-Monitoring-Incident-Response" target="_blank" rel="noopener noreferrer">Security Monitoring &amp; Incident Response</a> · <a class="link" href="https://github.com/shaddie-coder/cybersec" target="_blank" rel="noopener noreferrer">Phishing email checker</a></p>
+</div></section>
 
-        <section id="about">
-            <div class="container">
-                <div class="section-header">
-                    <h2>About Me</h2>
-                    <div class="header-line"></div>
-                </div>
+<section id="labs"><div class="container">
+<div class="section-header"><h2>Lab Challenges</h2><div class="header-line"></div></div>
+<div class="grid3">
+<article class="card">
+<img class="card-img" src="images/labs/lab1-dig-txt.png" alt="Terminal running dig for TXT records of thmlabs.com" loading="lazy">
+<h3>Passive DNS Reconnaissance</h3><span class="tag">TryHackMe · Passive Recon</span>
+<p><b>Problem:</b> Gather information about a target without touching its systems.</p>
+<p><b>Approach:</b> Queried a public resolver for the domain's TXT records and read the answer.</p>
+<p><b>Tools:</b> dig, whois, nslookup.</p>
+<p><b>Lesson:</b> Public DNS records can reveal a lot about a target without ever touching its systems.</p>
+</article>
+<article class="card">
+<img class="card-img" src="images/labs/lab2-nessus-smb.png" alt="Nessus high severity finding: Windows SMB shares unprivileged access" loading="lazy">
+<h3>Vulnerability Scanning with Nessus</h3><span class="tag">Cyber Shujaa lab</span>
+<p><b>Problem:</b> Find exposed services on a Windows lab host.</p>
+<p><b>Approach:</b> Ran a Nessus scan and reviewed the findings by severity.</p>
+<p><b>Tools:</b> Nessus, Kali Linux.</p>
+<p><b>Lesson:</b> A scan quickly shows exposed SMB shares, and the fix is tightening share permissions.</p>
+</article>
+<article class="card">
+<img class="card-img" src="images/labs/lab3-druid-metasploit.png" alt="Metasploit session on an Apache Druid server with the flag hidden" loading="lazy">
+<h3>Exploiting Apache Druid</h3><span class="tag">HTB Academy · Metasploit Framework</span>
+<p><b>Problem:</b> Gain access to a vulnerable web service in a lab.</p>
+<p><b>Approach:</b> Selected the matching Metasploit module, confirmed the target was vulnerable and opened a session.</p>
+<p><b>Tools:</b> Metasploit, Kali Linux.</p>
+<p><b>Lesson:</b> One unpatched, known vulnerability can give root access in minutes, so patching and reducing exposure matter most.</p>
+</article>
+</div>
+<p class="note" style="margin-top:1rem">Flags are hidden in the screenshots. All targets are intentionally vulnerable lab machines.</p>
+</div></section>
 
-                <div class="about-grid">
-                    <div class="about-panel">
-                        <p>
-                            I am a Computer Science student with a genuine passion for <strong>cybersecurity, networking, and problem-solving</strong>. I enjoy learning how systems work, identifying security threats, and finding practical ways to protect digital environments.
-                        </p>
-                        <p>
-                            Through my studies, certifications, internships, and hands-on projects, I am building practical experience in SOC operations, threat detection, incident response, and network security. I am committed to learning continuously, improving my skills, and gaining real-world experience that can help me contribute meaningfully to the cybersecurity field.
-                        </p>
-                        <ul class="about-interests">
-                            <li><i class="fas fa-check-circle"></i> SOC Operations</li>
-                            <li><i class="fas fa-check-circle"></i> Threat Detection</li>
-                            <li><i class="fas fa-check-circle"></i> Incident Response</li>
-                            <li><i class="fas fa-check-circle"></i> Network Security</li>
-                            <li><i class="fas fa-check-circle"></i> Vulnerability Assessment</li>
-                            <li><i class="fas fa-check-circle"></i> Ethical Hacking</li>
-                        </ul>
-                    </div>
+<section id="writeup"><div class="container">
+<div class="section-header"><h2>Writeup: SSH Brute Force to Root</h2><div class="header-line"></div></div>
+<div class="panel">
+<p><b>Scenario:</b> A simulated incident on <i>webserver01</i> (logs from 9–10 March). I compared normal activity with the attack to rebuild what the attacker did.</p>
+<p><b>Baseline:</b> Normal activity was routine sudo commands, key-based SSH logins for a deploy user and scheduled certbot cron jobs.</p>
+<h3 class="sub" style="margin-top:1.2rem">Timeline (auth.log, 10 March)</h3>
+<ul class="timeline">
+<li><b>03:14</b> One address (198.51.100.23) tries many invalid users: database, postgres, pi, support, guest.</li>
+<li><b>03:38–03:43</b> The attacker focuses on the <code>backup</code> account with repeated failed passwords.</li>
+<li><b>03:45:16</b> Password accepted for <code>backup</code>: initial access.</li>
+<li><b>03:45–03:47</b> Runs sudo, reads <code>/etc/sudoers</code> and opens a root shell.</li>
+<li><b>03:47</b> Creates user <code>sysupdate</code>, sets a password and adds it to the sudo group.</li>
+<li><b>03:47–03:48</b> Adds a passwordless sudoers entry and a cron job that runs curl every 10 minutes.</li>
+<li><b>03:48</b> Clears <code>.bash_history</code> to hide the activity.</li>
+<li><b>06:03</b> The attacker returns by logging in as <code>sysupdate</code>.</li>
+</ul>
+<h3 class="sub">MITRE ATT&amp;CK mapping</h3>
+<div class="tbl"><table><tr><th>Technique</th><th>Evidence</th></tr>
+<tr><td>T1110 Brute Force</td><td>Repeated failed SSH passwords from one source</td></tr>
+<tr><td>T1078 Valid Accounts</td><td>Successful login as <code>backup</code></td></tr>
+<tr><td>T1136.001 Create Local Account</td><td>New user <code>sysupdate</code></td></tr>
+<tr><td>T1548.003 Sudo and Sudo Caching</td><td>sudoers modified for passwordless root</td></tr>
+<tr><td>T1053.003 Cron</td><td>Recurring curl job added</td></tr>
+<tr><td>T1070.003 Clear Command History</td><td><code>.bash_history</code> emptied</td></tr></table></div>
+<p style="margin-top:1rem"><b>Result:</b> Critical severity. I recommended containing the host, disabling <code>backup</code> and <code>sysupdate</code>, removing the cron job and sudoers entry, enforcing key-only SSH and adding detection rules for repeated failures followed by success, new accounts and sudoers changes.</p>
+<div class="shots" style="margin-top:1rem">
+<figure><img class="card-img" src="images/projects/ir-baseline.png" alt="Baseline auth.log activity" loading="lazy">Normal activity</figure>
+<figure><img class="card-img" src="images/projects/ir-bruteforce.png" alt="Failed SSH logins for many invalid users" loading="lazy">Brute-force attempts</figure>
+<figure><img class="card-img" src="images/projects/ir-initial-access.png" alt="Password guessing against backup followed by a successful login" loading="lazy">Initial access</figure>
+<figure><img class="card-img" src="images/projects/ir-persistence.png" alt="Backdoor account, sudoers change and cron persistence" loading="lazy">Escalation and persistence</figure>
+</div>
+</div>
+</div></section>
 
-                    <div class="stats-grid">
-                        <div class="stat-card">
-                            <div class="stat-number">2+</div>
-                            <div class="stat-label">Years of learning and security practice</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">6</div>
-                            <div class="stat-label">Certificates and training programs</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">15+</div>
-                            <div class="stat-label">Projects, labs, and security exercises completed</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="resume">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Resume & Experience</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="resume-grid">
-                    <div class="resume-card">
-                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-
-                        <div class="resume-item">
-                            <div class="resume-item-header">
-                                <h4>BSc in Computer Science</h4>
-                                <span class="resume-date">Current</span>
-                            </div>
-                            <p class="resume-school">Murang'a University of Technology</p>
-                            <p class="resume-description">
-                                Studying computer science with practical focus on networking, security principles, system support, and technical project work.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="resume-card">
-                        <h3><i class="fas fa-briefcase"></i> Experience</h3>
-
-                        <div class="resume-item">
-                            <div class="resume-item-header">
-                                <h4>Cyber Security & Ethical Hacking</h4>
-                                <span class="resume-date">Jul 2026 – Present</span>
-                            </div>
-                            <p class="resume-company">Cryptonic Area</p>
-                            <ul class="resume-description-list">
-                                <li>Completed a project-based virtual internship focused on cybersecurity and ethical hacking.</li>
-                                <li>Gained practical experience in vulnerability assessment, network security, and threat analysis.</li>
-                                <li>Applied industry best practices and security frameworks in real-world style lab work.</li>
-                                <li>Strengthened technical, analytical, and problem-solving skills for SOC and cyber analyst roles.</li>
-                            </ul>
-                        </div>
-
-                        <div class="resume-item">
-                            <div class="resume-item-header">
-                                <h4>ICT Officer I</h4>
-                                <span class="resume-date">May 2026 – Sep 2026</span>
-                            </div>
-                            <p class="resume-company">Kenya School of Government</p>
-                            <ul class="resume-description-list">
-                                <li>Supported implementation and maintenance of information security measures to protect systems and networks.</li>
-                                <li>Monitored security events, assisted in vulnerability assessments, and supported incident response activities.</li>
-                                <li>Performed user account management, network troubleshooting, and basic security audits.</li>
-                                <li>Helped enforce cybersecurity policies and raise awareness of best practices among staff.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="certifications">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Certifications & Training</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="cert-grid">
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
-                        <h4>Data Analytics Training</h4>
-                        <p class="cert-issuer">ICT Authority Kenya</p>
-                        <p class="cert-date">Issued: Jul 20, 2026</p>
-                        <p class="cert-placeholder">Completed a data analytics training program focused on BI, reporting, and data preparation.</p>
-                        <p><a class="verify-link" href="https://training.smartacademy.go.ke/certificate-verification/?certificate_id=ICTA-1784531304-7855-49035" target="_blank" rel="noopener noreferrer">Verify certificate</a></p>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-laptop"></i></div>
-                        <h4>Computer Hardware Basics</h4>
-                        <p class="cert-issuer">Cisco Networking Academy</p>
-                        <p class="cert-date">Issued: Oct 11, 2024</p>
-                        <p class="cert-placeholder">Validated understanding of computer hardware fundamentals and troubleshooting basics.</p>
-                        <p><a class="verify-link" href="https://www.credly.com/badges/1a4549da-acd0-4bd4-b4f5-812a850385e5/" target="_blank" rel="noopener noreferrer">Verify badge</a></p>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
-                        <h4>Networking Basics</h4>
-                        <p class="cert-issuer">Cisco Networking Academy</p>
-                        <p class="cert-date">Issued: Mar 20, 2024</p>
-                        <p class="cert-placeholder">Covered networking foundations, IP addressing, data flow, and how devices communicate.</p>
-                        <p><a class="verify-link" href="https://www.credly.com/badges/0dd77386-e9a8-4909-93c2-309c317e77e2/" target="_blank" rel="noopener noreferrer">Verify badge</a></p>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-shield-virus"></i></div>
-                        <h4>Introduction to Cybersecurity</h4>
-                        <p class="cert-issuer">Cisco Networking Academy</p>
-                        <p class="cert-date">Issued: May 21, 2025</p>
-                        <p class="cert-placeholder">Built foundational knowledge in cyber threats, vulnerabilities, and cybersecurity practices.</p>
-                        <p><a class="verify-link" href="https://www.credly.com/badges/bd38b5f1-3651-436b-9fb9-1a51cdedd2c6/" target="_blank" rel="noopener noreferrer">Verify badge</a></p>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-code"></i></div>
-                        <h4>JavaScript Essentials 2</h4>
-                        <p class="cert-issuer">Cisco Networking Academy</p>
-                        <p class="cert-date">Issued: Oct 06, 2025</p>
-                        <p class="cert-placeholder">Focused on intermediate JavaScript concepts, object-oriented programming, and practical coding skills.</p>
-                        <p><a class="verify-link" href="https://www.credly.com/badges/be7dd83c-a20f-495c-a8b9-5d6a6f07187a/" target="_blank" rel="noopener noreferrer">Verify badge</a></p>
-                    </div>
-
-                    <div class="cert-card">
-                        <div class="cert-icon"><i class="fas fa-cloud"></i></div>
-                        <h4>Google Security Operations - SOAR Analyst</h4>
-                        <p class="cert-issuer">Google Cloud Skills</p>
-                        <p class="cert-date">Issued: May 4, 2026</p>
-                        <p class="cert-placeholder">Recognition for working with security operations and incident response workflows in cloud environments.</p>
-                        <p><a class="verify-link" href="https://www.skills.google/public_profiles/27d86ed5-157b-4e19-a2da-9e7f2cccf39b/badges/23959818" target="_blank" rel="noopener noreferrer">Verify badge</a></p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Technical Skills</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="skill-wrap">
-                    <div class="skill-card">
-                        <h4>Cybersecurity</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Technical Documentation</span>
-                            <span class="skill-tag">Risk Assessment</span>
-                            <span class="skill-tag">Vulnerability Assessment</span>
-                            <span class="skill-tag">Network Reconnaissance</span>
-                            <span class="skill-tag">Threat Analysis</span>
-                            <span class="skill-tag">Incident Management</span>
-                            <span class="skill-tag">Network Administration</span>
-                            <span class="skill-tag">Ethical Hacking</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card">
-                        <h4>Data & Analytics</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Microsoft Power BI</span>
-                            <span class="skill-tag">Business Intelligence</span>
-                            <span class="skill-tag">Data Cleaning</span>
-                            <span class="skill-tag">Data Preparation</span>
-                            <span class="skill-tag">Reporting</span>
-                            <span class="skill-tag">Presentation Skills</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card">
-                        <h4>Tools & Platforms</h4>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Linux</span>
-                            <span class="skill-tag">Windows</span>
-                            <span class="skill-tag">Networking</span>
-                            <span class="skill-tag">Cisco Packet Tracer</span>
-                            <span class="skill-tag">SIEM Basics</span>
-                            <span class="skill-tag">Security Monitoring</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Featured Projects</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="project-grid">
-                    <article class="project-card">
-                        <div>
-                            <h3>Security Monitoring & Incident Response</h3>
-                            <p>Repository focused on monitoring workflows, alert handling, and incident response processes for cybersecurity operations.</p>
-                        </div>
-                        <div class="project-meta"><span><a href="https://github.com/shaddie-coder/Security-Monitoring-Incident-Response" target="_blank" rel="noopener noreferrer">View on GitHub</a></span><span>Security Ops</span></div>
-                    </article>
-
-                    <article class="project-card">
-                        <div>
-                            <h3>OSINT Chicken Road 2 Investigation</h3>
-                            <p>Open-source intelligence investigation focused on digital reconnaissance, evidence gathering, and cyber threat analysis.</p>
-                        </div>
-                        <div class="project-meta"><span><a href="https://github.com/shaddie-coder/osint-chicken-road2-investigation" target="_blank" rel="noopener noreferrer">View on GitHub</a></span><span>OSINT</span></div>
-                    </article>
-
-                    <article class="project-card">
-                        <div>
-                            <h3>Cybersec</h3>
-                            <p>Phishing email checker project designed to help identify suspicious email indicators, detect malicious patterns, and improve awareness of phishing threats.</p>
-                        </div>
-                        <div class="project-meta"><span><a href="https://github.com/shaddie-coder/cybersec" target="_blank" rel="noopener noreferrer">View on GitHub</a></span><span>Phishing</span></div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="labs">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Lab Challenges</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="lab-grid">
-                    <article class="lab-card">
-                        <div>
-                            <h3>Malware Analysis Basics</h3>
-                            <p>Reviewed suspicious behavior and indicators to understand how malicious payloads operate in controlled environments.</p>
-                        </div>
-                        <div class="lab-meta"><span>Analysis</span><span>Beginner</span></div>
-                    </article>
-
-                    <article class="lab-card">
-                        <div>
-                            <h3>Web App Security Lab</h3>
-                            <p>Explored common vulnerabilities and mitigation strategies for web applications and system exposure.</p>
-                        </div>
-                        <div class="lab-meta"><span>Web</span><span>Security</span></div>
-                    </article>
-
-                    <article class="lab-card">
-                        <div>
-                            <h3>Log Analysis Investigation</h3>
-                            <p>Reviewed system and network logs to uncover anomalies, identify suspicious patterns, and document findings.</p>
-                        </div>
-                        <div class="lab-meta"><span>Forensics</span><span>Analysis</span></div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Contact Me</h2>
-                    <div class="header-line"></div>
-                </div>
-
-                <div class="contact-wrap">
-                    <div class="contact-card">
-                        <h3>Let’s connect</h3>
-                        <ul class="contact-list">
-                            <li><i class="fas fa-envelope"></i> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=maingishadrack39@gmail.com" target="_blank" rel="noopener noreferrer">maingishadrack39@gmail.com</a></li>
-                            <li>
-                                <i class="fas fa-phone"></i>
-                                <div class="phone-contact">
-                                    <a class="phone-number" href="tel:+254112467740" title="Call +254 112 467 740">0112467740</a>
-                                    <div class="phone-actions">
-                                        <a href="sms:+254112467740" title="Send a text message" aria-label="Text Shadrack"><i class="fas fa-comment-dots"></i> SMS</a>
-                                        <a href="https://wa.me/254112467740" target="_blank" rel="noopener noreferrer" title="Message on WhatsApp" aria-label="Message Shadrack on WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-                                    </div>
-                                </div>
-                            </li>
-                            <li><i class="fas fa-map-marker-alt"></i> Kenya</li>
-                        </ul>
-                    </div>
-
-                    <div class="contact-card">
-                        <form class="contact-form">
-                            <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required>
-                            <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
-                            <textarea name="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
-                            <button type="submit" class="btn btn-primary">Send Message</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <p>© 2026 Shadrack Maingi | Cybersecurity Portfolio</p>
-    </footer>
-    <script>
-        document.querySelector('.contact-form').addEventListener('submit', (event) => {
-            event.preventDefault();
-            const form = event.currentTarget;
-            const subject = `Portfolio message from ${form.elements.name.value}`;
-            const body = `Name: ${form.elements.name.value}\nEmail: ${form.elements.email.value}\n\n${form.elements.message.value}`;
-            const composeUrl = new URL('https://mail.google.com/mail/');
-            composeUrl.searchParams.set('view', 'cm');
-            composeUrl.searchParams.set('fs', '1');
-            composeUrl.searchParams.set('to', 'maingishadrack39@gmail.com');
-            composeUrl.searchParams.set('su', subject);
-            composeUrl.searchParams.set('body', body);
-            const composeWindow = window.open(composeUrl.toString(), '_blank');
-            if (composeWindow) {
-                composeWindow.opener = null;
-            } else {
-                window.location.href = composeUrl.toString();
-            }
-        });
-    </script>
+<section id="contact"><div class="container">
+<div class="section-header"><h2>Contact Me</h2><div class="header-line"></div></div>
+<div class="two">
+<div class="panel"><h3>Let’s connect</h3>
+<ul class="contact-list">
+<li><i class="fas fa-envelope"></i><a href="mailto:maingishadrack39@gmail.com">maingishadrack39@gmail.com</a></li>
+<li><i class="fab fa-linkedin-in"></i><a href="https://www.linkedin.com/in/shadrack-maingi-61076437a" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+<li><i class="fab fa-github"></i><a href="https://github.com/shaddie-coder" target="_blank" rel="noopener noreferrer">github.com/shaddie-coder</a></li>
+<li><i class="fas fa-flag"></i><a href="https://tryhackme.com/p/shaddie01" target="_blank" rel="noopener noreferrer">TryHackMe: shaddie01</a></li>
+<li><i class="fas fa-cube"></i><a href="https://profile.hackthebox.com/profile/01a0903d-f245-70e3-9ba0-08ede3794a11" target="_blank" rel="noopener noreferrer">Hack The Box profile</a></li>
+<li><i class="fas fa-map-marker-alt"></i>Nairobi, Kenya</li>
+</ul></div>
+<div class="panel">
+<form id="contact-form">
+<input type="text" id="cf-name" placeholder="Your Name" aria-label="Your Name" required>
+<input type="email" id="cf-email" placeholder="Your Email" aria-label="Your Email" required>
+<textarea id="cf-msg" placeholder="Your Message" aria-label="Your Message" required></textarea>
+<button type="submit" class="btn btn-primary">Send Message</button>
+<p class="note">This opens your email app with the message ready to send.</p>
+</form>
+</div>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><p>© 2026 Shadrack Maingi | Cybersecurity Portfolio</p></footer>
+<script>
+var t=document.querySelector('.nav-toggle'),m=document.getElementById('nav-menu');
+t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');t.setAttribute('aria-expanded','false')}});
+document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('cf-name').value,f=document.getElementById('cf-email').value,g=document.getElementById('cf-msg').value;
+location.href='mailto:maingishadrack39@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(g+'\n\nFrom: '+n+' ('+f+')')});
+</script>
 </body>
 </html>
